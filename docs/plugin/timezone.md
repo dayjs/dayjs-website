@@ -18,15 +18,15 @@ dayjs.extend(timezone);
 const timestamp = "2014-06-01 12:00";
 const tz = "America/New_York";
 
-const dayjsLocal = dayjs(timestamp); //assumes UTC
-//dayjsLocal.toISOString() -> 2014-06-01T12:00:00.000Z
-//dayjsLocal.format('YYYY-MM-DDTHH:mm:ss') -> 2014-06-01T12:00:00
+const dayjsUtc = dayjs.utc(timestamp); //parsed as UTC; plain dayjs(timestamp) would parse in host local time
+//dayjsUtc.toISOString() -> 2014-06-01T12:00:00.000Z
+//dayjsUtc.format('YYYY-MM-DDTHH:mm:ss') -> 2014-06-01T12:00:00
 
-const dayjsAmerica = dayjsLocal.tz(tz); //existing time treated as UTC
+const dayjsAmerica = dayjsUtc.tz(tz); //same instant, displayed in America/New_York
 //dayjsAmerica.toISOString() -> 2014-06-01T12:00:00.000Z
 //dayjsAmerica.format('YYYY-MM-DDTHH:mm:ss') -> 2014-06-01T08:00:00
 
-const dayjsAmericaKeep = dayjsLocal.tz(tz, true); //existing time treated as local time
+const dayjsAmericaKeep = dayjsUtc.tz(tz, true); //interprets 12:00 as wall-clock time in America/New_York, changing the instant
 //dayjsAmericaKeep.toISOString() -> 2014-06-01T16:00:00.000Z
 //dayjsAmericaKeep.format('YYYY-MM-DDTHH:mm:ss') -> 2014-06-01T12:00:00
 ```
