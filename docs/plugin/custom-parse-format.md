@@ -14,8 +14,9 @@ dayjs.extend(customParseFormat);
 dayjs("05/02/69 1:02:03 PM -05:00", "MM/DD/YY H:mm:ss A Z");
 // Returns an instance containing '1969-05-02T18:02:03.000Z'
 
-dayjs("2018 Enero 15", "YYYY MMMM DD", "es");
-// Returns an instance containing '2018-01-15T00:00:00.000Z'
+require("dayjs/locale/es");
+dayjs("2018 enero 15", "YYYY MMMM DD", "es").format("YYYY-MM-DD");
+// "2018-01-15"
 
 dayjs("1970-00-00", "YYYY-MM-DD", true); // strict parsing
 ```
