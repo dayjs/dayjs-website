@@ -35,3 +35,5 @@ List of added formats:
 | `GGGG` | 2017                  | ISO Week Year @>>IsoWeek                |
 | `z`    | EST                   | Abbreviated named offset @>>Timezone    |
 | `zzz`  | Eastern Standard Time | Unabbreviated named offset @>>Timezone  |
+
+Unlike `Z` and `ZZ`, which return numeric offsets, `z` and `zzz` use the runtime's short and long time zone names. The result depends on the time zone and date and can vary by runtime. For example, `z` can return `GMT+1` for Paris in winter and `GMT+2` in summer.
