@@ -96,9 +96,6 @@ function Intro() {
           <a href="https://github.com/ken-swyfft" target="_blank">
             <img src="https://avatars.githubusercontent.com/u/65305317?s=52&v=4" />
           </a>
-          <a href="https://opencollective.com/filerev" target="_blank">
-            <img src="https://github.com/user-attachments/assets/f4441432-f758-46f5-98ec-e29f7052bbe0" />
-          </a>
           <a href="https://opencollective.com/carboneio" target="_blank">
             <img width="70" src="https://github.com/user-attachments/assets/d054421a-e381-4ed2-9eb8-a14e2e89c730" />
           </a>
