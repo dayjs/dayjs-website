@@ -111,7 +111,7 @@ function Intro() {
           <a href="https://github.com/sentdm" target="_blank" alt><img alt="" src="https://avatars.githubusercontent.com/u/153308555?s=200&v=4" /></a>
           <a href="https://onlydoc.com/" target="_blank" alt><img style={{ width: '160px' }} alt="" src="https://github.com/user-attachments/assets/f5d5938e-48a1-420b-af72-c4012d3941c1" /></a>
           <a href="https://chudovo.com" target="_blank" alt><img alt="" src="https://github.com/user-attachments/assets/319f838a-9d8d-46ef-b887-f1b247f2fcec" /></a>
-          <a href="https://unaimytext.com" target="_blank" alt><img alt="" src="https://github.com/user-attachments/assets/8510473a-c097-4bc9-8c61-b7515194f6f5" /></a>
+          <a href="https://unaimytext.com" rel="sponsored" target="_blank" alt><img alt="" src="https://github.com/user-attachments/assets/8510473a-c097-4bc9-8c61-b7515194f6f5" /></a>
           <a href="https://detectgpt.io/" target="_blank" alt rel="sponsored"><img width="70" alt="detectgpt" src="https://github.com/user-attachments/assets/77200824-2a32-42e1-8840-db2151bbac1a" /></a>
           <a href="https://www.buyvps.com" target="_blank" alt><img style={{ width: '160px' }} alt="" src="https://www.buyvps.com/wp-content/uploads/2026/02/logo-A-1.svg" /></a>
           <a href="https://opencollective.com/bluelight" target="_blank" alt><img alt="" width="70" src="https://github.com/user-attachments/assets/5108c56e-9666-45a6-bd0d-9f4b26597987" /></a>
