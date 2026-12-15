@@ -96,9 +96,6 @@ function Intro() {
           <a href="https://github.com/ken-swyfft" target="_blank">
             <img src="https://avatars.githubusercontent.com/u/65305317?s=52&v=4" />
           </a>
-          <a href="https://opencollective.com/carboneio" target="_blank">
-            <img width="70" src="https://github.com/user-attachments/assets/d054421a-e381-4ed2-9eb8-a14e2e89c730" />
-          </a>
           <a href="https://www.netrouting.com" target="_blank" alt="Netrouting Dedicated Servers">
             <img width="70" src="https://netrouting.com/wp-content/uploads/2026/04/Logo-netrouting.png"/>
           </a>
