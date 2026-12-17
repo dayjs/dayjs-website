@@ -112,6 +112,7 @@ function Intro() {
           <a href="https://detectgpt.io/" target="_blank" alt rel="sponsored"><img width="70" alt="detectgpt" src="https://github.com/user-attachments/assets/77200824-2a32-42e1-8840-db2151bbac1a" /></a>
           <a href="https://www.buyvps.com" target="_blank" alt><img style={{ width: '160px' }} alt="" src="https://www.buyvps.com/wp-content/uploads/2026/02/logo-A-1.svg" /></a>
           <a href="https://opencollective.com/bluelight" target="_blank" alt><img alt="" width="70" src="https://github.com/user-attachments/assets/5108c56e-9666-45a6-bd0d-9f4b26597987" /></a>
+          <a href="https://opencollective.com/darkvps" target="_blank" rel="sponsored"><img alt="" width="70" src="https://github.com/user-attachments/assets/803b9292-8bad-4f99-8e2e-8d9e492a5355" /></a>
         </div>
         <div style={{ marginTop: '24px', textAlign: 'left' }}>
           Chudovo - <a style={{ color: '#000' }} href="https://chudovo.com/legacy-system-modernization/" target="_blank" rel="noopenernoreferrer">
