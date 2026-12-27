@@ -126,9 +126,6 @@ function Intro() {
         <div style={{ marginTop: '24px', textAlign: 'left' }}>
           Looking for an easy way to convert PDFs? The <b><a style={{ color: '#000' }} href="https://pdffly.com/" target="_blank">free PDF converter by PDFFly</a></b> offers a simple solution for everyday document tasks.
         </div>
-        <div style={{ marginTop: '24px', textAlign: 'left' }}>
-          Struggling with tight deadlines? Choose a trusted <a style={{ color: '#000' }} href="https://essayservice.com/" target="_blank">essay writing service</a> to get well-researched papers delivered on time.
-        </div>
       </div>
       <div className="hide">
         <translate desc="plugin">
